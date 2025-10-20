@@ -1,0 +1,11 @@
+# Ignora archivos de credenciales y configuración
+*.json
+
+# Ignora archivos generados por Python
+__pycache__/
+*.pyc
+.env
+
+# Ignora archivos de BigQuery y carpetas de entorno virtual
+.venv/
+venv/
